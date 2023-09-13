@@ -15,9 +15,9 @@ A docker application makes up of a **Client**, **Host** and **Registry.**
 
 ## Docker commands
 
-- docker build : Builds an image from a Dockerfile.
-- docker pull: Downloads an image from a registry.
-- docker run: Creates and run a new container from an image.
-- docker push: Uploads an image to a registry.
-- docker start: Start one or more stopped containers.
-- docker stop: Stops one or more running containers.
+- **docker build** : Builds an image from a Dockerfile.
+- **docker pull**: Downloads an image from a registry.
+- **docker run**: Creates and run a new container from an image.
+- **docker push**: Uploads an image to a registry.
+- **docker start**: Start one or more stopped containers.
+- **docker stop**: Stops one or more running containers.
