@@ -2,6 +2,7 @@
 Congratulations on starting your journey on docker, before we dive into creating docker files and images for applications. Let's create a simple HelloWorld application.
 > [!NOTE]
 > Syntax highlighting in the new callout.
+>
 > [!NOTE]
 > The commands displayed should be executed on command line
 
