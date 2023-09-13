@@ -1,7 +1,8 @@
 ## Pull Your First Docker Image
 Congratulations on starting your journey on docker, before we dive into creating docker files and images for applications. Let's create a simple HelloWorld application.
+
+> [!NOTE]
 > The commands displayed should be executed on command line
-{.is-info}
 
 Download and install [Docker](https://docs.docker.com/desktop/) if you haven't already.After docker has been installed and running.
 
